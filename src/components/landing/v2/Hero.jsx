@@ -49,11 +49,12 @@ export default function Hero() {
     <section className="hero">
       <div className="wrap hero-grid">
         <div>
-          <span className="eyebrow">Built by neurodivergent founders</span>
+          <span className="eyebrow">Built by neurodivergent founders who burned out first</span>
           <h1>Your brain was never<br />the problem. <em>Your systems<br />were.</em></h1>
-          <p className="lead">NeuroAligned OS is the operating system for neurodivergent entrepreneurs. Get energy-based planning that works with your actual capacity, body doubling for instant momentum, and shame-free tracking that makes progress finally feel real — so you can build a business without burning out first.
+          <p className="lead">The crash after every big push isn't a character flaw. It's what happens when a business runs on willpower instead of energy.
 
           </p>
+          <p className="lead">NeuroAligned OS plans around the capacity you actually have — so a hyperfocus sprint doesn't end in a shutdown, a low day doesn't turn into shame, and you can keep earning without spending yourself to do it.</p>
           <div className="hero-ctas">
             <button className="btn btn-primary" onClick={handleStart}>Start Free Trial — No Card Needed</button>
             <a href="#demo" className="btn btn-ghost" onClick={(e) => {e.preventDefault();document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' });}}>See how it works</a>
