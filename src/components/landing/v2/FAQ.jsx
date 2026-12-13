@@ -25,9 +25,12 @@ export default function FAQ() {
 
   return (
     <section className="faq" id="faq">
-      <div className="wrap">
-        <span className="eyebrow">Questions, answered plainly</span>
-        <h2>Before you start</h2>
+      <div className="wrap faq-grid">
+        <div className="faq-head">
+          <span className="eyebrow">Questions, answered plainly</span>
+          <h2>Before you start</h2>
+          <p>Everything people ask before the trial starts.</p>
+        </div>
         <div className="faq-list">
           {FAQS.map(([q, a], i) => (
             <div key={q} className="faq-item" data-open={open === i}>

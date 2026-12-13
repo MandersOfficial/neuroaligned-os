@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { Check } from 'lucide-react';
 import { Analytics } from '@/lib/analytics';
 
 const STATES = {
@@ -35,6 +36,8 @@ const STATES = {
   }
 };
 
+const PROMISES = ['No card needed', 'Full access', 'Cancel anytime'];
+
 export default function Hero() {
   const navigate = useNavigate();
   const [state, setState] = useState('hyperfocus');
@@ -51,17 +54,24 @@ export default function Hero() {
         <div>
           <span className="eyebrow">Built by neurodivergent founders who burned out first</span>
           <h1>Your brain was never<br />the problem. <em>Your systems<br />were.</em></h1>
-          <p className="lead">The crash after every big push isn't a character flaw. It's what happens when a business runs on willpower instead of energy.
+          <p className="lead lead-hook">The crash after every big push isn't a character flaw. It's what happens when a business runs on willpower instead of energy.</p>
+          <p className="lead lead-sub">NeuroAligned OS plans around the capacity you actually have — so a hyperfocus sprint doesn't end in a shutdown, a low day doesn't turn into shame, and you can keep earning without spending yourself to do it.</p>
 
-          </p>
-          <p className="lead">NeuroAligned OS plans around the capacity you actually have — so a hyperfocus sprint doesn't end in a shutdown, a low day doesn't turn into shame, and you can keep earning without spending yourself to do it.</p>
           <div className="hero-ctas">
-            <button className="btn btn-primary" onClick={handleStart}>Start Free Trial — No Card Needed</button>
-            <a href="#demo" className="btn btn-ghost" onClick={(e) => {e.preventDefault();document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' });}}>See how it works</a>
+            <button className="btn btn-primary btn-lg" onClick={handleStart}>Start 14 days free</button>
+            <a
+              href="#how"
+              className="btn btn-ghost btn-lg"
+              onClick={(e) => { e.preventDefault(); document.getElementById('how')?.scrollIntoView({ behavior: 'smooth' }); }}
+            >
+              See how it works
+            </a>
           </div>
-          <div className="hero-note">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
-            14-day free trial &nbsp;·&nbsp; No credit card &nbsp;·&nbsp; Cancel anytime
+
+          <div className="offer-chips">
+            {PROMISES.map((p) => (
+              <span key={p} className="chip"><Check />{p}</span>
+            ))}
           </div>
         </div>
 

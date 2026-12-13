@@ -9,7 +9,7 @@ import Statement from '@/components/landing/v2/Statement';
 import Features from '@/components/landing/v2/Features';
 import HowItWorks from '@/components/landing/v2/HowItWorks';
 import Testimonials from '@/components/landing/v2/Testimonials';
-import CTABanner from '@/components/landing/v2/CTABanner';
+import TrialOffer from '@/components/landing/v2/TrialOffer';
 import FAQ from '@/components/landing/v2/FAQ';
 import Footer from '@/components/landing/v2/Footer';
 
@@ -27,7 +27,7 @@ export default function Landing() {
         <Features />
         <HowItWorks />
         <Testimonials />
-        <CTABanner />
+        <TrialOffer />
         <FAQ />
       </main>
       <Footer />

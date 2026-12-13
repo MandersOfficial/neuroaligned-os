@@ -10,9 +10,15 @@ export default function Navbar() {
   return (
     <header>
       <nav className="wrap">
-        <a href="#" className="logo" onClick={(e) => { e.preventDefault(); setOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>
-          <Logo size={42} />
+        <a
+          href="#"
+          className="logo"
+          onClick={(e) => { e.preventDefault(); setOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+        >
+          <Logo size={30} />
+          <span className="wordmark">NeuroAligned<span>OS</span></span>
         </a>
+
         <div className="nav-mid">
           <div className="nav-links">
             <a href="#how">How it works</a>
@@ -21,6 +27,7 @@ export default function Navbar() {
             <a href="#faq">FAQ</a>
           </div>
         </div>
+
         <div className="nav-cta">
           <button className="nav-login" onClick={() => navigate('/login')}>Log in</button>
           <a
